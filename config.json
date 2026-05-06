@@ -1,0 +1,11 @@
+{
+  "Program": "phishingDetector",
+  "CloudConfig": {
+    "Zone": "us-east-1",
+    "Flavor": "t3.micro",
+    "BucketName": "tu-unique-bucket-name"
+  },
+  "RunConfig": {
+    "Ports": ["8080"]
+  }
+}

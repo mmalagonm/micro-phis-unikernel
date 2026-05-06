@@ -1,0 +1,9 @@
+{
+  "Args": ["main.py"],
+  "Files": ["main.py"],
+  "CloudConfig": {
+    "Zone": "us-east-1",
+    "Flavor": "t3.micro",
+    "BucketName": "tu-unique-bucket-name"
+  }
+}
